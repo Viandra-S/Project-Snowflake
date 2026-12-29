@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>A little something for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="screen name-screen" id="name-screen" aria-labelledby="name-title">
+      <div class="name-card">
+        <div class="lock-wrap" aria-hidden="true">
+          <svg class="lock" viewBox="0 0 120 140" fill="none">
+            <path class="shackle" d="M34 58V39a26 26 0 0 1 52 0v19" />
+            <rect class="body" x="19" y="55" width="82" height="70" rx="15" />
+            <circle class="keyhole" cx="60" cy="84" r="7" />
+            <path class="keyhole" d="M56 88h8l4 17H52z" />
+          </svg>
+          <span class="lock-glow"></span>
+        </div>
+        <p class="eyebrow">A private little adventure</p>
+        <h1 id="name-title">Before we begin…</h1>
+        <p class="intro">This page is meant for someone special.<br>What should I call you?</p>
+        <form id="name-form" autocomplete="off">
+          <label class="sr-only" for="name-input">Your name</label>
+          <input id="name-input" name="name" type="text" placeholder="Your Name" maxlength="40" required autofocus>
+          <button type="submit">Unlock <span aria-hidden="true">↗</span></button>
+          <p class="feedback" id="name-feedback" aria-live="polite"></p>
+        </form>
+        <p class="quiet-note">Take your time. There’s no rush.</p>
+      </div>
+      <span class="corner-mark" aria-hidden="true">✦</span>
+    </section>
+
+    <section class="screen password-screen" id="password-screen" aria-labelledby="password-title" hidden>
+      <div class="password-card">
+        <div class="seal" aria-hidden="true">✦</div>
+        <p class="eyebrow">You found your way in</p>
+        <h1 id="password-title">Welcome, Amani.</h1>
+        <p class="intro">One more little secret stands between you<br class="desktop-break"> and the next part of your adventure.</p>
+        <form id="password-form" autocomplete="off">
+          <label class="sr-only" for="password-input">Password</label>
+          <input id="password-input" name="password" type="password" placeholder="Enter the password" required>
+          <button type="submit">Continue <span aria-hidden="true">↗</span></button>
+          <p class="feedback" id="password-feedback" aria-live="polite"></p>
+        </form>
+        <p class="quiet-note">A clue may be closer than you think.</p>
+        <button class="back-link" type="button" id="back-button">← Back</button>
+      </div>
+      <span class="leaf leaf-one" aria-hidden="true"></span>
+      <span class="leaf leaf-two" aria-hidden="true"></span>
+      <div class="petal-garden" aria-hidden="true">
+        <i class="outline-petal petal-one"></i><i class="outline-petal petal-two"></i>
+        <i class="outline-petal petal-three"></i><i class="outline-petal petal-four"></i>
+        <i class="outline-petal petal-five"></i><i class="outline-petal petal-six"></i>
+        <i class="outline-petal petal-seven"></i><i class="outline-petal petal-eight"></i>
+        <i class="outline-petal petal-nine"></i><i class="outline-petal petal-ten"></i>
+        <i class="outline-petal petal-eleven"></i><i class="outline-petal petal-twelve"></i>
+        <i class="outline-petal petal-thirteen"></i>
+      </div>
+    </section>
+  </main>
+  <div class="lavender-transition" id="lavender-transition" aria-hidden="true">
+    <div class="lavender-garden" id="lavender-garden"></div>
+    <span class="transition-glint">✦</span>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
